@@ -1,0 +1,23 @@
+{
+  "tables": {
+    "posts": {
+      "columns": [
+        { "name": "id", "type": "increments", "nullable": false },
+        { "name": "title", "type": "string", "nullable": false },
+        { "name": "body", "type": "text", "nullable": false },
+        { "name": "created_at", "type": "datetime", "nullable": true },
+        { "name": "updated_at", "type": "datetime", "nullable": true }
+      ],
+      "auto_increment": 2,
+      "rows": [
+        {
+          "id": 1,
+          "title": "Hello from PowerShell",
+          "body": "Every request deserves a new runspace.",
+          "created_at": "2026-01-01T00:00:00.0000000+00:00",
+          "updated_at": "2026-01-01T00:00:00.0000000+00:00"
+        }
+      ]
+    }
+  }
+}

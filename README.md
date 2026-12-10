@@ -18,7 +18,7 @@ Prerequisites: **PowerShell 7.4+** (Windows or Linux) and **Pode**.
 
 ```powershell
 Install-Module Pode
-git clone https://github.com/example/laravel-powershell.git
+git clone https://github.com/rzwibowo/lapow.git
 cd laravel-powershell
 ./artisan.ps1 serve
 ```

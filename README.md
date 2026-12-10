@@ -1,4 +1,4 @@
-# Laravel PowerShell (`laravel-powershell`)
+# Laravel PowerShell (`lapow`)
 
 Laravel's developer experience. PowerShell's soul. **Every request deserves a new runspace.**
 
